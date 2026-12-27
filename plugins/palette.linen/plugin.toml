@@ -1,0 +1,14 @@
+id = "palette.linen"
+name = "Linen"
+version = "1.0.0"
+description = "A warm white workbench with indigo selections, plum keywords and green strings."
+api = "2.0.0"
+capabilities = []
+
+[[contributes.themes]]
+id = "palette.linen"
+path = "themes/linen.theme.json"
+
+[[contributes.color_schemes]]
+id = "palette.linen"
+path = "schemes/linen.icls"

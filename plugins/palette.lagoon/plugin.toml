@@ -1,0 +1,14 @@
+id = "palette.lagoon"
+name = "Lagoon"
+version = "1.0.0"
+description = "A dark teal workbench with sea glass selections, amber keywords and ice blue function names."
+api = "2.0.0"
+capabilities = []
+
+[[contributes.themes]]
+id = "palette.lagoon"
+path = "themes/lagoon.theme.json"
+
+[[contributes.color_schemes]]
+id = "palette.lagoon"
+path = "schemes/lagoon.icls"

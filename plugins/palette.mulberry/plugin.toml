@@ -1,0 +1,14 @@
+id = "palette.mulberry"
+name = "Mulberry"
+version = "1.0.0"
+description = "A deep aubergine workbench with soft pink highlights, lavender functions and mint strings."
+api = "2.0.0"
+capabilities = []
+
+[[contributes.themes]]
+id = "palette.mulberry"
+path = "themes/mulberry.theme.json"
+
+[[contributes.color_schemes]]
+id = "palette.mulberry"
+path = "schemes/mulberry.icls"

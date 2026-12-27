@@ -1,0 +1,44 @@
+{
+  "schema": "lucid-marketplace-v1",
+  "plugins": [
+    {
+      "id": "palette.lagoon",
+      "name": "Lagoon",
+      "version": "1.0.0",
+      "description": "A dark teal workbench with sea glass selections, amber keywords and ice blue function names.",
+      "api": "2.0.0",
+      "kind": "dark",
+      "palette": "#10232C#1B3641#58D4BE#81DBEF#E1F3F7",
+      "author": "Lucid Text",
+      "notes": "First release with a workbench theme and a matching editor color scheme.",
+      "package": "palette.lagoon-1.0.0.lucidplugin",
+      "sha256": "608a8ab1c331d9e9c48af3c3b4959d3f120f88e14750daa8fa6fc8aa21a6218f"
+    },
+    {
+      "id": "palette.linen",
+      "name": "Linen",
+      "version": "1.0.0",
+      "description": "A warm white workbench with indigo selections, plum keywords and green strings.",
+      "api": "2.0.0",
+      "kind": "light",
+      "palette": "#FFFDF8#F1EFE9#385BA5#476FBD#2E303A",
+      "author": "Lucid Text",
+      "notes": "First release with a workbench theme and a matching editor color scheme.",
+      "package": "palette.linen-1.0.0.lucidplugin",
+      "sha256": "1ad5f4d4c8ff856471d3c57bfef9250df77cbf9654b856d37e564122454b0abb"
+    },
+    {
+      "id": "palette.mulberry",
+      "name": "Mulberry",
+      "version": "1.0.0",
+      "description": "A deep aubergine workbench with soft pink highlights, lavender functions and mint strings.",
+      "api": "2.0.0",
+      "kind": "dark",
+      "palette": "#211B2A#352C42#F49AC3#DCABFC#F6EDF8",
+      "author": "Lucid Text",
+      "notes": "First release with a workbench theme and a matching editor color scheme.",
+      "package": "palette.mulberry-1.0.0.lucidplugin",
+      "sha256": "ab5d1c268b3d75326c62333268509d6e7dd67eebbc45d6134e2531fa2d0e2c05"
+    }
+  ]
+}

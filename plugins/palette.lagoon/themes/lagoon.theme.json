@@ -1,0 +1,44 @@
+{
+  "name": "Lagoon",
+  "dark": true,
+  "islands": false,
+  "editorScheme": "schemes/lagoon.icls",
+  "colors": {
+    "bg0": "#0D1D25",
+    "bg1": "#10232C",
+    "bg2": "#172E38",
+    "bg3": "#1B3641",
+    "border": "#325260",
+    "hover": "#244651",
+    "chosen": "#22596A",
+    "fg": "#E1F3F7",
+    "muted": "#A3BFC9",
+    "accent": "#58D4BE",
+    "focusRing": "#81DBEF"
+  },
+  "ui": {
+    "*": {
+      "background": "bg3",
+      "foreground": "fg",
+      "infoForeground": "muted",
+      "borderColor": "border",
+      "hoverBackground": "hover",
+      "selectionBackground": "chosen",
+      "focusColor": "focusRing"
+    },
+    "MainWindow": {
+      "background": "bg0"
+    },
+    "Editor": {
+      "background": "bg1",
+      "foreground": "fg"
+    },
+    "ToolWindow": {
+      "background": "bg2"
+    },
+    "Button": {
+      "default.startBackground": "accent",
+      "default.foreground": "#10212A"
+    }
+  }
+}

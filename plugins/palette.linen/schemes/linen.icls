@@ -1,0 +1,51 @@
+<scheme name="Linen" version="142" parent_scheme="Default">
+  <colors>
+    <option name="CARET_ROW_COLOR" value="F1EFE9" />
+    <option name="SELECTION_BACKGROUND" value="DCE5FD" />
+    <option name="GUTTER_BACKGROUND" value="F8F5EE" />
+    <option name="CARET_COLOR" value="2E303A" />
+  </colors>
+  <attributes>
+    <option name="TEXT">
+      <value>
+        <option name="FOREGROUND" value="2E303A" />
+        <option name="BACKGROUND" value="FFFDF8" />
+      </value>
+    </option>
+    <option name="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="8B3867" />
+      </value>
+    </option>
+    <option name="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="33704D" />
+      </value>
+    </option>
+    <option name="DEFAULT_FUNCTION_DECLARATION">
+      <value>
+        <option name="FOREGROUND" value="215DA4" />
+      </value>
+    </option>
+    <option name="DEFAULT_FUNCTION_CALL">
+      <value>
+        <option name="FOREGROUND" value="215DA4" />
+      </value>
+    </option>
+    <option name="DEFAULT_NUMBER">
+      <value>
+        <option name="FOREGROUND" value="7B4B20" />
+      </value>
+    </option>
+    <option name="DEFAULT_LINE_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="707662" />
+      </value>
+    </option>
+    <option name="DEFAULT_BLOCK_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="707662" />
+      </value>
+    </option>
+  </attributes>
+</scheme>

@@ -1,0 +1,44 @@
+{
+  "name": "Linen",
+  "dark": false,
+  "islands": false,
+  "editorScheme": "schemes/linen.icls",
+  "colors": {
+    "bg0": "#F1EDE5",
+    "bg1": "#FFFDF8",
+    "bg2": "#F8F5EE",
+    "bg3": "#F1EFE9",
+    "border": "#DBD5C9",
+    "hover": "#ECE8E0",
+    "chosen": "#DCE5FD",
+    "fg": "#2E303A",
+    "muted": "#606575",
+    "accent": "#385BA5",
+    "focusRing": "#476FBD"
+  },
+  "ui": {
+    "*": {
+      "background": "bg3",
+      "foreground": "fg",
+      "infoForeground": "muted",
+      "borderColor": "border",
+      "hoverBackground": "hover",
+      "selectionBackground": "chosen",
+      "focusColor": "focusRing"
+    },
+    "MainWindow": {
+      "background": "bg0"
+    },
+    "Editor": {
+      "background": "bg1",
+      "foreground": "fg"
+    },
+    "ToolWindow": {
+      "background": "bg2"
+    },
+    "Button": {
+      "default.startBackground": "accent",
+      "default.foreground": "#FFFFFF"
+    }
+  }
+}

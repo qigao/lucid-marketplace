@@ -1,0 +1,44 @@
+{
+  "name": "Mulberry",
+  "dark": true,
+  "islands": false,
+  "editorScheme": "schemes/mulberry.icls",
+  "colors": {
+    "bg0": "#1D1825",
+    "bg1": "#211B2A",
+    "bg2": "#2B2335",
+    "bg3": "#352C42",
+    "border": "#51425E",
+    "hover": "#433650",
+    "chosen": "#61446D",
+    "fg": "#F6EDF8",
+    "muted": "#C0ACC8",
+    "accent": "#F49AC3",
+    "focusRing": "#DCABFC"
+  },
+  "ui": {
+    "*": {
+      "background": "bg3",
+      "foreground": "fg",
+      "infoForeground": "muted",
+      "borderColor": "border",
+      "hoverBackground": "hover",
+      "selectionBackground": "chosen",
+      "focusColor": "focusRing"
+    },
+    "MainWindow": {
+      "background": "bg0"
+    },
+    "Editor": {
+      "background": "bg1",
+      "foreground": "fg"
+    },
+    "ToolWindow": {
+      "background": "bg2"
+    },
+    "Button": {
+      "default.startBackground": "accent",
+      "default.foreground": "#10212A"
+    }
+  }
+}

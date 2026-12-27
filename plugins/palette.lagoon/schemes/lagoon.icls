@@ -1,0 +1,51 @@
+<scheme name="Lagoon" version="142" parent_scheme="Darcula">
+  <colors>
+    <option name="CARET_ROW_COLOR" value="1B3641" />
+    <option name="SELECTION_BACKGROUND" value="22596A" />
+    <option name="GUTTER_BACKGROUND" value="172E38" />
+    <option name="CARET_COLOR" value="E1F3F7" />
+  </colors>
+  <attributes>
+    <option name="TEXT">
+      <value>
+        <option name="FOREGROUND" value="E1F3F7" />
+        <option name="BACKGROUND" value="10232C" />
+      </value>
+    </option>
+    <option name="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="FFC38E" />
+      </value>
+    </option>
+    <option name="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="9ADEAE" />
+      </value>
+    </option>
+    <option name="DEFAULT_FUNCTION_DECLARATION">
+      <value>
+        <option name="FOREGROUND" value="88D9FE" />
+      </value>
+    </option>
+    <option name="DEFAULT_FUNCTION_CALL">
+      <value>
+        <option name="FOREGROUND" value="88D9FE" />
+      </value>
+    </option>
+    <option name="DEFAULT_NUMBER">
+      <value>
+        <option name="FOREGROUND" value="D3B1FF" />
+      </value>
+    </option>
+    <option name="DEFAULT_LINE_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="759BAA" />
+      </value>
+    </option>
+    <option name="DEFAULT_BLOCK_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="759BAA" />
+      </value>
+    </option>
+  </attributes>
+</scheme>
