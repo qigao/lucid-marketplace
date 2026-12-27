@@ -14,14 +14,14 @@ The [public catalog](https://raw.githubusercontent.com/qigao/lucid-marketplace/m
 
 1. Copy a folder in `plugins/`. Use a unique lowercase `publisher.name` folder and matching plugin ID. Reserve `lucid.*` for built-in packages.
 2. Set the name, description and three-part version in `plugin.toml`. Set the author and release notes in `listing.toml`. Use API `2.0.0`, an empty capabilities array, and only theme and color scheme contributions. Include only files you have permission to publish.
-3. Use Python 3.11 or newer to build the catalog. With the Lucid Text authoring tool on PATH, run the native checks too.
+3. Use Python 3.11 or newer and the Lucid Text authoring tool. Publishing to `catalog/` runs the native checker on every generated package. Supply its path with `--checker` or put `lucid-plugin` on PATH.
 
 ```sh
 python scripts/build.py --out catalog --checker lucid-plugin
 python scripts/test_build.py -v
 ```
 
-Omit `--checker lucid-plugin` for a Python-only build. It verifies the listing and archive structure. The native checker also parses theme and color scheme definitions.
+For a local preview, run `python scripts/build.py` to build into `dist/`. The Python checks validate contribution IDs, theme colors, scheme definitions and bundled `editorScheme` references. The native checker runs automatically when available.
 
 4. Submit the source and generated catalog changes in one pull request. Increment the version for each release. Keep older archives unchanged so cached catalogs can continue to use them.
 
@@ -29,4 +29,4 @@ Omit `--checker lucid-plugin` for a Python-only build. It verifies the listing a
 
 The catalog uses schema `lucid-marketplace-v1`. Each entry describes one current version, its author, release notes, visual style, optional five-color preview, archive filename and SHA-256. Every package is a deterministic ZIP containing its manifest and declared theme resources. Executable extensions are outside this catalog.
 
-CI rebuilds the published files, compares their bytes with the committed catalog and uploads the current distribution as a workflow artifact. Merging the reviewed files into `main` publishes the catalog. The repository does not require a server or database.
+CI uses the Python checks, reproduces the committed catalog byte for byte and compares the Git history with the base commit. It rejects downgrades and changes to previously published archives, including removal of older releases. The workflow uploads the current distribution as an artifact. Merging the reviewed files into `main` publishes the catalog. The repository does not require a server or database.
